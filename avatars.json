@@ -1,5 +1,5 @@
 {
   "avatars": [
-    { "id": "mika", "name": "Mika", "file": "mika.vrm", "style": "playful", "zoom": 1.0, "y": 0 }
+    { "id": "mika", "name": "Mika", "file": "mika.vrm", "style": "playful", "zoom": 1.0, "y": 0, "mouth": 0.7, "pitch": 1.7, "rate": 1.1 }
   ]
 }
